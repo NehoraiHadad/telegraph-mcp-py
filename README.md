@@ -28,8 +28,8 @@ pip install telegraph-mcp-py
 ### From Source
 
 ```bash
-git clone https://github.com/NehoraiHadad/telegraph-mcp
-cd telegraph-mcp/telegraph-mcp-py
+git clone https://github.com/NehoraiHadad/telegraph-mcp-py.git
+cd telegraph-mcp-py
 pip install -e .
 ```
 
